@@ -1,0 +1,11 @@
+{
+  "name": "Sajha - Verifiable Local Civic Budgeting",
+  "description": "Bridging Nepal's local budgets to blockchain-verified accountability on Solana",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
